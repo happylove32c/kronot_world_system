@@ -1,0 +1,236 @@
+ACT TWO — “Error Detected”
+Scene 1 — The Tower
+
+Deep inside the Aureline District, the rationing tower rises like a steel needle through the fog.
+
+Thousands of sensors monitor energy use, water flow, transport permits, food distribution.
+
+For six years the tower has never gone offline.
+
+Until tonight.
+
+Red lights pulse across the control chamber.
+
+A mechanical voice announces:
+
+“Signal anomaly detected.
+Predictive model failure probability: 0.03%.
+Investigating cause.”
+
+Scene 2 — The Response Team
+
+A transport shuttle lands on the tower’s upper platform.
+
+Three figures step out.
+
+Agent Mara Ilyas
+
+Lean. Focused. Sharp eyes that move like scanners.
+
+She wears the gray coat of the Tower Response Directorate, the branch responsible for protecting the algorithm's infrastructure.
+
+Mara used to be a systems engineer.
+
+Now she hunts system failures.
+
+She studies the tower readout.
+
+“Someone disrupted the signal.”
+
+Behind her steps a second figure.
+
+Felix Rook
+
+Tall. Broad shouldered. Smiling like he just walked into a comedy show instead of a government investigation.
+
+He carries a diagnostic case.
+
+“Good news,” Felix says cheerfully.
+
+Mara doesn't look at him.
+
+“There is no good news.”
+
+Felix grins.
+
+“Sure there is. If the tower exploded we'd be working overtime.”
+
+The third unit walks down the ramp.
+
+Not human.
+
+Service Bot: LUMEN-3
+
+Compact, humanoid frame. Camera eyes glowing soft blue.
+
+Its voice sounds almost friendly.
+
+“Good evening, Response Team. I calculate a 94% probability that a citizen has committed unauthorized system interference.”
+
+Felix pats the robot on the shoulder.
+
+“See? Lumen's optimistic too.”
+
+The robot pauses.
+
+“I am not programmed for optimism.”
+
+Scene 3 — The Discovery
+
+Inside the tower control room.
+
+LUMEN-3 connects directly into the system ports.
+
+Its eyes flicker rapidly as it scans.
+
+Mara studies the signal logs.
+
+Something strange appears.
+
+The disruption wasn't a cyber attack.
+
+It was a physical interference signal.
+
+Old-school.
+
+Crude.
+
+Improvised.
+
+Felix whistles.
+
+“Someone jammed the tower?”
+
+Mara nods slowly.
+
+“That shouldn't be possible.”
+
+Felix shrugs.
+
+“Tell that to whoever just did it.”
+
+Scene 4 — The Algorithm
+
+The tower’s central display lights up.
+
+A diagram appears.
+
+The National Resource Optimization Algorithm.
+
+Felix leans against the console.
+
+“Still crazy to think this thing runs the whole country.”
+
+Mara responds quietly.
+
+“It was built to prevent collapse.”
+
+The algorithm was created twelve years ago.
+
+Before it existed, resource distribution was chaotic.
+
+Cities ran out of water.
+
+Energy grids failed.
+
+Food transport collapsed during the Supply Riots.
+
+So the government built an AI system designed to make perfect decisions.
+
+It monitors everything:
+
+Power consumption
+Water flow
+Transportation demand
+Economic productivity
+Population density
+
+The system calculates resource efficiency scores for every district.
+
+High scoring districts receive more resources.
+
+Low scoring districts get less.
+
+Eventually those districts are labeled:
+
+Resource Inefficient Zones
+
+Felix folds his arms.
+
+“The system says it's fair.”
+
+Mara looks at the map of districts.
+
+Dark zones blinking across the city.
+
+“Math doesn't care who it hurts.”
+
+Scene 5 — The Impossible Variable
+
+LUMEN-3 finishes scanning.
+
+“Conclusion reached.”
+
+Mara turns.
+
+“What caused the disruption?”
+
+The robot pauses.
+
+Processing.
+
+“Unknown.”
+
+Felix laughs.
+
+“Unknown?”
+
+“Correct.”
+
+The robot's eyes dim slightly.
+
+“The interference signal does not match any known technological registry.”
+
+Mara’s eyes narrow.
+
+“That means someone built it themselves.”
+
+The robot nods.
+
+“Correct.”
+
+Felix smiles wider.
+
+“Well that's interesting.”
+
+Mara stares at the signal trace on the screen.
+
+It leads straight into the abandoned district.
+
+A place the algorithm already marked for decline.
+
+She speaks quietly.
+
+“Find the source.”
+
+Scene 6 — Somewhere in the District
+
+In a dim garage workshop, Kronot watches a handheld scanner.
+
+The screen shows a blinking signal.
+
+Government vehicles entering the district.
+
+Response team deployed.
+
+He exhales slowly.
+
+“Four days.”
+
+He lifts the signal jammer from the table.
+
+“That's faster than usual.”
+
+Outside, search drones begin to wake up.
+
+The hunt has started.

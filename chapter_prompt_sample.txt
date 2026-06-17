@@ -1,0 +1,23 @@
+REQUEST: CHAPTERS
+
+ACT: Act One
+
+CONTEXT:
+4 days after the government marks another district as "resource inefficient".
+
+SCENE FOCUS:
+Kronot sits at his workshop table surrounded by scrap robot parts and tools. 
+He is building a signal jamming device from destroyed government drones.
+
+During the process he pauses, pulls out a small tablet, and plays a recording.
+
+The recording says:
+"Happy birthday Evan. Make a wish."
+
+Evan Ellis is Kronot's real name.
+
+GOAL:
+Introduce Kronot’s character, his loneliness, and hint at his past life before becoming Kronot.
+
+FORMAT:
+Write this as the opening act of a comic story with clear scene descriptions and dialogue.
